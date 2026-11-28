@@ -10,6 +10,8 @@ test-aliases:
     value: "py-v0.7.0"
   - alias: "go"
     value: "go-v0.49"
+  - alias: "haskell"
+    value: "haskell-v0.1"
   - alias: "failing"
     value: ""
 
@@ -85,6 +87,16 @@ implementations:
       type: local
       path: images/go
       dockerfile: Dockerfile.peer
+    transports: [tcp]
+    secureChannels: [noise]
+    muxers: [yamux]
+    
+  - id: haskell-v0.1
+    source:
+      type: github
+      repo: adust09/hs-libp2p
+      commit: dec360eeae60a4096dcf8928dcc90bb46f5ba389
+      dockerfile: interop/hole-punch/Dockerfile
     transports: [tcp]
     secureChannels: [noise]
     muxers: [yamux]
