@@ -7,7 +7,10 @@ Pure-bash implementation of NAT hole punching interoperability tests for libp2p 
 The hole-punch test suite verifies that libp2p implementations can establish direct peer-to-peer connections through NAT (Network Address Translation) devices. Tests create realistic network topologies and measure DCUtR protocol functionality.
 
 **Current implementations**:
-- **rust-libp2p**: v0.56
+- **rust-libp2p**: v0.56 (tcp, quic-v1)
+- **nim-libp2p**: v2.2 (tcp, quic-v1)
+- **hs-libp2p**: v0.1 (tcp)
+- **minip2p**: [deepso7/minip2p](https://github.com/deepso7/minip2p), a sans-I/O Rust implementation (quic-v1)
 - **Router**: Linux-based NAT router
 - **Relay**: rust-libp2p v0.56 relay server
 

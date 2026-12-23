@@ -41,6 +41,18 @@ implementations:
     secureChannels: [noise, tls]
     muxers: [yamux, mplex]
 
+  # minip2p (Rust, sans-I/O). QUIC only: its DCUtR keeps only /quic-v1 punch
+  # candidates. The app is in deepso7/minip2p, binary minip2p-hole-punch-interop.
+  - id: minip2p
+    source:
+      type: github
+      repo: deepso7/minip2p
+      commit: 998dc75ed15a8a942da8aa03cf6e8a5b97ec7cb9
+      dockerfile: tests/interop/unified-testing/Dockerfile.hole-punch
+    transports: [quic-v1]
+    secureChannels: [noise]
+    muxers: [yamux]
+
   - id: nim-v2.2
     source:
       type: github
